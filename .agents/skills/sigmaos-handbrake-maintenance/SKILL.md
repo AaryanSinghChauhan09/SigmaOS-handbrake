@@ -1,6 +1,6 @@
 ---
 name: sigmaos-handbrake-maintenance
-description: Maintain SigmaOS-handbrake (sigmaos): HandBrake video transcoder launcher.
+description: "Maintain SigmaOS-handbrake (sigmaos): HandBrake video transcoder launcher."
 ---
 
 # SigmaOS-handbrake Maintenance & Parity Skill
