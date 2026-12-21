@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `handbrake_launcher`
 
+## CLI
+
+```
+sigmaos-handbrake — SigmaOS HandBrake video transcoder launcher
+
+Usage: sigmaos-handbrake [app-args...]
+
+Candidates (first available wins): HandBrake:handbrake
+Set SIGMAOS_HANDBRAKE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
