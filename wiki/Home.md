@@ -4,7 +4,7 @@ HandBrake video transcoder launcher.
 
 ## Overview
 
-`SigmaOS-handbrake` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-handbrake` — HandBrake video transcoder launcher. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
