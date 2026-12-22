@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  handbrake_launcher
+- Provides:  `handbrake_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
