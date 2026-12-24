@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-handbrake (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-handbrake (sigmaos, Shell).
 ---
 
 # SigmaOS-handbrake — Debian & Linux Mint Parity Skill
